@@ -65,7 +65,7 @@
     "@opentelemetry/sdk-trace-base": "^2.11.0",
     "@opentelemetry/sdk-trace-node": "^2.11.0",
     "fast-check": "^4.10.2",
-    "prool": "^0.2.16",
+    "prool": "^0.3.0",
     "viem": "^2.57.2"
   },
   "publishConfig": {
