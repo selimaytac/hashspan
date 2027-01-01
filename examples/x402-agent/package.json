@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.4",
-    "prool": "^0.2.16",
+    "prool": "^0.3.0",
     "tsx": "^4.23.15"
   }
 }
